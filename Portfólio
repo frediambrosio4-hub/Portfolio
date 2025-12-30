@@ -1,0 +1,42 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfólio</title>
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo">Fredi Marcos Ambrósio</a>
+
+        <nav>
+            <a href="#"class="active">Inicio</a>
+            <a href="#">Meus Projectos</a> 
+            <a href="#">Habilidades</a>
+            <a href="#">Formação</a>
+            <a href="#">Contactos</a>
+        </nav>
+    </header>
+    <section class="home">
+    <div>
+        <div class="home-img">
+            <img src="Minha foto.jpg" alt="">
+    </div>
+     
+</div class="home-content">
+<h1>O meu nome é Fredi <span> Fredi</span> </h1>
+<h3 class="typing-text">Eu sou um estudante <span></span></h3>
+<p>Eu sou um estudante do segundo ano do curso de Suporte Informático</p>
+<div class="social-icons">
+<a href="#" class="Rede Social Instagram"></a>
+<a href="#" class="Rede Social WhatsApp"></a>
+</div>
+
+<a href="#" class="btn">Disponível</a>
+
+
+    </section>
+
+</body>
+</html>

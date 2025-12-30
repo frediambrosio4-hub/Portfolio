@@ -1,0 +1,214 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style22.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+
+
+    <title>Portfólio</title>
+</head>
+<body>
+
+<!-- HEADER / NAVBAR -->
+<header>
+    <a href="#home" class="logo">Fredi Marcos</a>
+
+    <nav class="nav-bar">
+        <a href="#home" class="active">Início</a>
+        <a href="#sobre">Sobre Mim</a>
+        <a href="#projectos">Projetos</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contactos">Contactos</a>
+        
+    </nav>
+
+    <button class="mode-toggle" id="mode-toggle">🌙</button>
+</header>
+
+<main>
+    <!-- HOME -->
+    <section id="home" class="home">
+        <div class="home-img">
+            <img src="Minha foto.jpg" alt="Foto de Fredi Marcos">
+        </div>
+
+        <div class="home-content">
+            <h1>Olá, meu nome é <span>Fredi</span></h1>
+            <h2 class="typing-text" id="typing-text"></h2>
+
+
+            <p>Sou estudante de Suporte Informático e desenvolvedor frontend júnior,
+                focado em criar interfaces modernas, acessíveis e responsivas.
+            </p>
+
+
+             <!-- Botão baixar CV -->
+   <p> <a href=".pdf" download class="btn-cv">Baixar CV</a></p>
+
+            <div class="social-icons">
+                <a href="https://wa.me/258849214737" target="_blank" rel="noopener">WhatsApp</a>
+                <a href="https://instagram.com/namelesssomeone" target="_blank" rel="noopener">Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+
+        <div class="sobre-container">
+            <p>
+                Sou um programador frontend júnior em formação, cursando o primeiro ano
+                de Suporte Informático, com forte interesse em HTML, CSS e boas práticas.
+            </p>
+
+            <ul>
+                <li>Desenvolvimento de interfaces responsivas</li>
+                <li>Manutenção e configuração de hardware e software</li>
+                <li>Configuração de redes LAN e troubleshooting</li>
+                <li>Boa comunicação e trabalho em equipe</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- PROJECTOS -->
+    <section id="projectos">
+        <h2>Meus Projetos</h2>
+
+        <div class="projects-grid">
+
+            <article class="project-card">
+                <img src="BI.png" alt="Projeto Bilhete de Identidade">
+                <h3>Bilhete de Identidade</h3>
+                <p>Projeto para digitalizar e organizar documentos pessoais.</p>
+            </article>
+
+            <a href="PROJECTO INTEGRADO DE ELECTRICIDADE CV3.pdf" target="_blank" class="project-click">
+                <article class="project-card">
+                    <img src="CAPA DE PROJECTO.png" alt="Projeto de Electrificação">
+                    <h3>Projecto de Electrificação</h3>
+                    <p>Projecto completo de electrificação de uma casa T3.</p>
+                </article>
+            </a>
+
+            <a href="https://sites.google.com/view/cineopinio/p%C3%A1gina-inicial" target="_blank" class="project-click">
+                <article class="project-card">
+                    <img src="CINE.png" alt="Site CineOpinio">
+                    <h3>Site Pessoal</h3>
+                    <p>Website responsivo voltado para entretenimento.</p>
+                </article>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- GALERIA -->
+<section id="galeria">
+    <h2>Galeria</h2>
+
+    <div class="gallery-container">
+        <div class="gallery-wrapper">
+            <div class="gallery-grid">
+
+                <!-- Imagens -->
+                <a href="eu e marvin.jpg" class="gallery-item" data-type="image">
+                    <img src="eu e marvin.jpg" alt="Eu e Marvin">
+                </a>
+
+                <a href="Big D.jpg" class="gallery-item" data-type="image">
+                    <img src="Big D.jpg" alt="Big D">
+                </a>
+
+                <a href="ruca.png" class="gallery-item" data-type="image">
+                    <img src="ruca.png" alt="Ruca">
+                </a>
+
+                <a href="Joystick.jpg" class="gallery-item" data-type="image">
+                    <img src="Joystick.jpg" alt="Joystick">
+                </a>
+
+                <!-- Vídeos -->
+                <a href="Video 1.mp4" class="gallery-item" data-type="video">
+                    <img src="Tirolesa 2.png" alt="Vídeo 1">
+                    <span class="play-icon">▶</span>
+                </a>
+
+                <a href="Video 2.mp4" class="gallery-item" data-type="video">
+                    <img src="tirolesa.png" alt="Vídeo 2">
+                    <span class="play-icon">▶</span>
+                </a>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades">
+        <h2>Habilidades</h2>
+        <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <img src="html-icon.webp" width="170">
+            <div class="skill-bar"><div class="skill-fill html"></div></div>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <img src="css-icon.webp" width="170">
+            <div class="skill-bar"><div class="skill-fill css"></div></div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Hardware & Redes</h3>
+            <img src="computer-cpu-icon.png" width="170">
+            <div class="skill-bar"><div class="skill-fill hw"></div></div>
+        </div>
+
+        </div>
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section id="formacao">
+        <h2>Formação Académica</h2>
+
+        <ul class="formacao-list">
+            <li><strong>10ª Classe</strong> – Externato Albert Einstein (2023)</li>
+            <li><strong>1º Ano Electricidade Industrial</strong> – ITC</li>
+            <li><strong>1º Ano Suporte Informático</strong> – Atualmente</li>
+        </ul>
+    </section>
+
+    <!-- CONTACTOS -->
+<section id="contactos">
+        <h2>Contactos</h2>
+
+        <div class="contact-info">
+            <p>📞 +258 849 214 737</p>
+            <p>✉ frediambrosio4@gmail.com</p>
+        </div>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu email" required>
+            <textarea placeholder="Mensagem" rows="5" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+</section>
+
+</main>
+
+<!-- Botão voltar ao topo -->
+<button id="topBtn">↑</button>
+
+<!-- SCRIPTS -->
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+</body>
+</html>

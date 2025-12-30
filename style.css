@@ -1,0 +1,196 @@
+body{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(10, 2, 60);
+    font-family:"poppins";
+
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 15px;
+    background-color: rgba(69, 73, 130, 0.607);
+}
+
+.logo{
+    color: aquamarine;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+nav{
+    list-style: none;
+    align-items: center;
+    background-color: rgb(2, 2, 59);
+    border-radius: 30px;
+    width: 600px;
+    height: 60px;
+    font-size: large;
+    font-family: "poppins";
+     position: right;
+  top: 0;
+  left: 0;
+  width: 60%;
+  height: 70px;
+  padding: 0 40px;
+
+  background: rgba(255, 255, 255, 0.15); 
+  backdrop-filter: blur(15px);           
+  -webkit-backdrop-filter: blur(15px);
+ color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+nav a{
+      color: white;           
+  text-decoration: none;  
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  transition: color 0.3s; 
+}
+
+nav li{
+    display: inline-block;
+    padding: 0px 20px;
+
+}
+
+nav a:hover{
+    color: rgb(6, 246, 246);
+}
+
+button{
+    padding: 10px 20px;
+    background-color: blue;
+    border: none;
+    border-radius: 60px;
+    cursor: pointer;
+
+}
+
+ button:hover{
+    background-color: aqua;
+ }
+ .home-img {
+  text-align: center;       /* Centraliza a imagem horizontalmente */
+  margin: 20px 0;           /* Espaço acima e abaixo */
+}
+
+/* A própria imagem */
+.home-img img {
+  width: 150px;             /* Largura da imagem */
+  height: auto;             /* Mantém proporção */
+  border-radius: 50%;       /* Deixa a imagem redonda */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Sombra suave */
+  transition: transform 0.3s, opacity 0.3s; /* Efeito ao passar o mouse */
+}
+
+/* Efeito hover */
+.home-img img:hover {
+  transform: scale(1.1);   /* Aumenta levemente */
+  opacity: 0.9;             
+}
+
+
+.home-content {
+  text-align: center;
+  padding: 80px 20px;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #1a1a1a, #2b2b2b);
+  border-radius: 15px;
+  max-width: 900px;
+  margin: 50px auto;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Pequeno efeito ao passar o mouse sobre o card */
+.home-content:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* Títulos principais */
+.home-content h1 {
+  font-size: 42px;
+  margin: 10px 0;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #ffffff;
+  position: relative;
+}
+
+/* Efeito sutil de sublinhado animado no nome */
+.home-content h1 span {
+  color: #00e0ff;
+  font-weight: 700;
+}
+
+.home-content h1 span::after {
+  content: '';
+  display: block;
+  height: 3px;
+  width: 0%;
+  background-color: #00e0ff;
+  transition: width 0.4s ease;
+}
+
+.home-content h1 span:hover::after {
+  width: 100%;
+}
+
+/* Subtítulo */
+.home-content .typing-text {
+  font-size: 24px;
+  color: #cccccc;
+  margin-bottom: 20px;
+  font-style: italic;
+  letter-spacing: 0.5px;
+  transition: color 0.3s;
+}
+
+.home-content .typing-text:hover {
+  color: #00e0ff;
+}
+
+/* Parágrafo */
+.home-content p {
+  font-size: 18px;
+  color: #dddddd;
+  line-height: 1.7;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+/* Botão principal */
+.buton {
+  display: inline-block;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;                    /* Cor do texto */
+  background-color: #00e0ff;      /* Cor de fundo */
+  border-radius: 8px;             /* Cantos arredondados */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Sombra suave */
+  transition: all 0.3s ease;      /* Animação suave */
+  letter-spacing: 0.5px;
+}
+
+/* Efeito ao passar o mouse */
+.buton:hover {
+  background-color: #00b8cc;      /* Fundo mais escuro */
+  transform: translateY(-3px) scale(1.05); /* Pequeno “pop” */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
